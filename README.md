@@ -4,20 +4,20 @@ My pet project Android application in which I try to bring the classic Mafia gam
 
 ## ✨ Features
 
-- **🌐 Global Chat** - Connect with players worldwide in real-time
+- **🌐 Global Chat** - Connect with players in real-time
 - **💬 Private Messaging** - Direct chat with your friends
 - **👥 Friend System** - Add and manage your gaming buddies
-- **🛍️ In-App Shop** - Purchase coins and unlock exclusive content
-- **🔐 Secure Authentication** - Safe login and registration system
+- **🛍️ In-App Shop** - Purchase coins
+- **🔐 Secure Authentication** - Login and registration system
 
 ## 🛠️ Tech Stack
 
 - **Kotlin** - Primary programming language
-- **Jetpack Compose** - Modern declarative UI toolkit
+- **Jetpack Compose** - UI
 - **Hilt** - Dependency injection framework
-- **Retrofit** - Type-safe HTTP client for REST API communication
+- **Retrofit** - HTTP library for REST API communication
 - **WebSockets** - Real-time bidirectional communication
-- **RevenueCat** - In-app purchases and subscription management
+- **RevenueCat** - In-app purchases
 - **Room** - caching
 
 ## 📱 Screenshots
